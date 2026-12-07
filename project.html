@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Franklyn Mabalot</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Project CSS -->
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="common.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">
+            <i class="fas fa-code"></i>
+            <span>Franklyn Mabalot</span>
+        </a>
+
+        <nav>
+            <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html" class="active">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+
+        <div class="section-heading">
+
+            <span class="section-subtitle">
+                MY CREATIVE WORK
+            </span>
+
+            <h1>
+                My <span>Projects</span>
+            </h1>
+
+            <p>
+                Here are some of the projects I have created while
+                learning programming and web development.
+                Each project represents my progress, creativity,
+                and passion for technology.
+            </p>
+
+        </div>
+
+
+        <!-- Project Filters -->
+        <div class="project-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="web">
+                Web Development
+            </button>
+
+            <button class="filter-btn" data-filter="java">
+                Java
+            </button>
+
+            <button class="filter-btn" data-filter="other">
+                Other
+            </button>
+
+        </div>
+
+
+        <!-- Project Cards -->
+        <div class="projects-container">
+
+
+            <!-- Project 1 -->
+            <div class="project-card" data-category="web">
+
+                <div class="project-image">
+                    <i class="fas fa-globe"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Web Development
+                    </span>
+
+                    <h2>Personal Portfolio</h2>
+
+                    <p>
+                        A personal portfolio website designed to
+                        introduce myself, showcase my skills,
+                        and display my programming projects.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="index.html" class="project-btn">
+                            <i class="fas fa-eye"></i>
+                            View Project
+                        </a>
+
+                        <a href="https://github.com" class="github-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+            <div class="project-card" data-category="java">
+
+                <div class="project-image">
+                    <i class="fas fa-calculator"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Java Programming
+                    </span>
+
+                    <h2>Simple Calculator</h2>
+
+                    <p>
+                        A beginner-friendly calculator that performs
+                        basic mathematical operations using
+                        Java programming.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>JOptionPane</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="SimpleCalculator.java" class="project-btn">
+                            <i class="fas fa-eye"></i>
+                            View Project
+                        </a>
+
+                        <a href="https://github.com" class="github-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 3 -->
+            <div class="project-card" data-category="web">
+
+                <div class="project-image">
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Web Development
+                    </span>
+
+                    <h2>Student Information Page</h2>
+
+                    <p>
+                        A simple webpage that displays student
+                        information, educational background,
+                        and personal interests.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="index.html" class="project-btn">
+                            <i class="fas fa-eye"></i>
+                            View Project
+                        </a>
+
+                        <a href="https://github.com" class="github-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 4 -->
+            <div class="project-card" data-category="other">
+
+                <div class="project-image">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Game Development
+                    </span>
+
+                    <h2>My First Game</h2>
+
+                    <p>
+                        A small game project created to explore
+                        game development, programming logic,
+                        and interactive experiences.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Game Development</span>
+                        <span>Programming</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://create.roblox.com/dashboard/creations/experiences/10780411995/overview" class="project-btn">
+                            <i class="fas fa-eye"></i>
+                            View Project
+                        </a>
+
+                        <a href="https://github.com" class="github-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Empty Message -->
+        <p class="no-projects">
+            No projects found in this category.
+        </p>
+
+
+        <!-- Call To Action -->
+        <div class="projects-cta">
+
+            <h2>
+                Have a project idea?
+            </h2>
+
+            <p>
+                I'm always excited to learn, build,
+                and explore new ideas.
+            </p>
+
+            <a href="contact.html" class="cta-btn">
+                Contact Me
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 Franklyn Mabalot.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="project.js"></script>
+
+    <script src="common.js"></script>
+</body>
+</html>
